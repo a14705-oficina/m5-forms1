@@ -51,4 +51,4 @@ Durante o desenvolvimento deste projeto foram encontradas algumas dificuldades, 
 ---
 
 ## 🔗 URL Aplicação Web
-➤ https://a14705-oficina.infinityfree.me/m5-fp02/form.html
+➤ https://a14705-oficina.infinityfree.me/lista/form.html
