@@ -1,4 +1,4 @@
-# 📊 Gestão de Infraestrutura Escolar – Aplicação Web
+# 📊 Desenvolvimento de um Sistema de Listas – Aplicação Web
 
 ## 👤 Identificação
 - **Nome do aluno:** Diogo Campelo
